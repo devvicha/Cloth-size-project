@@ -1,0 +1,12 @@
+name: cloth-size
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r requirements.txt
+      - joblib
+      - ruff
+      - black
